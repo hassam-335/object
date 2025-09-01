@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <button id="fadeBtn">FadeToggle</button>
+   <div id="panel" style="display: none;background-color: crimson;">this is Fade Toggle</div>
+</body>
+<script src="js/jquery-3.7.1.min.js"></script>
+<script>
+    $(document).ready(function(){
+        $("fadeBtn").click(function(){
+            $("panel").fadeToggle(500);
+        })
+    })
+</script>
+</script>
+</html>

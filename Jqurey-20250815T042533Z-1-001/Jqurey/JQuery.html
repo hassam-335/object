@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>heading 1</h1>
+    <h2>heading 2</h2>
+    <h3>heading 3</h3>
+
+    <p>Lorem ipsum dolor sit amet.</p>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nisi, non!</p>
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Veritatis veniam recusandae dignissimos ut quos fugit.</p>
+    <br>
+    <br>
+    <br>
+    <h2 id="myid">click me !!!</h2>
+    <p>Lorem ipsum dolor sit amet.</p>
+</body>
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script>
+        // console.log($);
+        $('h1').click(function(){
+            console.log("click on h1")
+        })
+        $('h2').click(function(){
+            console.log("click on h2")
+        })
+        $('h3').click(function(){
+            console.log("click on h3")
+        })
+        $('p').click(function(){
+            console.log("click here")
+        })
+        $(document).ready(function(){
+            $('#myid').click(function(){
+                $(this).css("color","blue");
+            })
+        })
+    </script>
+    
+</html>
